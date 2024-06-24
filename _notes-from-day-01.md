@@ -1,4 +1,4 @@
-we'd asked people to be in the room at 8am sharp, mostly people rocked up between 9-10. But that's okay because it's a fairly soft start.
+We'd asked people to be in the room at 8am sharp, mostly people rocked up between 9-10. But that's okay because it's a fairly soft start.
 
 Introduced the course - a bit about programming, who wants to be a coder, what languages people know. What we're going to teach.
 
